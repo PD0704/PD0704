@@ -2,9 +2,11 @@
 
 # Hi, I'm Prahelika Dutta 👋
 
+🌐 **Portfolio:** [prahelika-portfolio.onrender.com](https://prahelika-portfolio.onrender.com)
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&center=true&vCenter=true&width=560&lines=ASP.NET+Core+%26+Unity+Developer;Web+backends+with+C%23+and+.NET;AR+experiences+with+Unity+and+AR+Foundation" alt="Typing SVG" /></a>
 
-**Software Developer · ASP.NET Core & Unity · Pune, India**
+**Software Developer · ASP.NET Core & Unity · India**
 
 </div>
 
